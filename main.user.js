@@ -4,7 +4,7 @@
 // @version      2.16.2
 // @description  萌娘百科看Lih的镜像站的评论，同时集成了作品讨论的评论
 // @author       鬼影233
-// @license      MIT
+// @license      MITNC-1.0
 // @match        zh.moegirl.org.cn/*
 // @match        mzh.moegirl.org.cn/*
 // @match        mobile.moegirl.org.cn/*
